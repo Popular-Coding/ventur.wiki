@@ -1,4 +1,4 @@
-Welcome to our Ventur Wiki, the one-stop-shop for all things you need to know when it comes to development at Ventur. Here you'll find:
+Welcome to our Viki, the one-stop-shop for all things you need to know when it comes to development at Ventur. Here you'll find:
 
 * [A description of Ventur](https://github.com/Popular-Coding/ventur/wiki/Ventur-Wiki#ventur)
 * [The Ventur Components](https://github.com/Popular-Coding/ventur/wiki/Ventur-Wiki#the-components-of-ventur)
