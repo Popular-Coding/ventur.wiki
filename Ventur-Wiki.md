@@ -55,6 +55,18 @@ Here's our [source code](https://github.com/Popular-Coding/ventur/tree/wiki-dev-
 
 ## dApps
 
+### Ventur Verified
+
+### Subscription dApp
+
+### RFP dApp
+
+### Payroll dApp
+
+### Hiring Portal
+
+### Professional Networking dApp
+
 # The Ventur Roadmap
 ### [Check out our Roadmap on GitHub](https://github.com/orgs/Popular-Coding/projects/6)
 
