@@ -37,5 +37,5 @@ For details on implementation, functionality, and testing, check out the [source
 ## dApps
 
 # The Ventur Roadmap
-## The Roadmap
-![Roadmap](https://github.com/Popular-Coding/ventur/blob/wiki-dev-branch/media/ventur_roadmap.png)
+### [Check out our Roadmap on GitHub](https://github.com/orgs/Popular-Coding/projects/6)
+
