@@ -1,5 +1,3 @@
-# What Is Ventur?
-
 ### [Ventur](https://ventur.network/)
 
 Ventur is a business enablement parachain built on Substrate. The Ventur network is comprised of decentralized apps that support business processes such as:
