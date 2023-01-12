@@ -23,5 +23,10 @@ Because Ventur is built on Substrate, which means it is backed by all the securi
 
 Polkadot is also an open source ecosystem [seeing rapid growth in development activity](https://cointelegraph.com/news/polkadot-hits-all-time-high-in-development-activity). Not only are we excited to be a part of this growing community, we're excited for you all to help our products grow, as well. The goal of these guides is to help you help us, with an introduction to our visions for the future, and how we plan on achieving those goals. 
 
-## Our Roadmap
+# The Components Of Ventur
+## Pallets
+## dApps
+
+# Our Roadmap
+## The Roadmap
 ![Roadmap](https://github.com/Popular-Coding/ventur/blob/wiki-dev-branch/media/ventur_roadmap.png)
