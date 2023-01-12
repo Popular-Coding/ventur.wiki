@@ -70,3 +70,55 @@ Here's our [source code](https://github.com/Popular-Coding/ventur/tree/wiki-dev-
 # The Ventur Roadmap
 ### [Check out our Roadmap on GitHub](https://github.com/orgs/Popular-Coding/projects/6)
 
+# Contributing to Ventur
+
+We welcome all contributions to Ventur, but to keep our development consistent and efficient, we request that if you choose to help us, you follow these guidelines: 
+
+## GitHub Flow
+
+### Branching Strategy
+
+Our production code all lives on the `main` branch in our [GitHub Repository](https://github.com/Popular-Coding/ventur/tree/main). To commit your changes to our `main` branch, please develop on your own, separate branch. You can do this by calling: 
+
+`git checkout -b <your-branch-name>`
+
+Once you're ready, push your commit to GitHub, and submit a pull request to merge your branch into the `main` branch. Code review is required to merge code, so request the Popular Coding team members
+
+* [Gryczka](https://github.com/Gryczka)
+* [GinSiuCheng](https://github.com/GinSiuCheng)
+* [d-z-o](https://github.com/d-z-o)
+* [maciekzielonka](https://github.com/maciekzielonka)
+
+as reviewers for the pull requests. Please describe the changes as well as your test plan when submitting your pull request. We will review the differential, and try to get back with comments within 24 hours. 
+
+### Semantic Commits
+
+Please follow [these style guidelines](https://www.conventionalcommits.org/en/v1.0.0/) when committing your code.
+
+### Test Coverage
+
+At Ventur, we know that a world that abandons testing abandons all hope for success and order, and instead plunges into a deep chasm of despair. That's why we strive for robust testing, which means manual end-to-end tests and extensive unit tests. For all of our pallets, we look to maintain a threshold of 75% test coverage. Luckily, the `cargo tarpaulin` command will compile your code, run your unit tests, and tell you what amount of test coverage you've achieved. We have `cargo tarpaulin` running in our GitHub pipeline, but you're welcome to also run `cargo tarpaulin` locally on your command line. If your code lowers our test coverage, or if you cannot reasonably achieve at least 75% test coverage, please include explanations for why in your pull request. 
+
+For manual e2e testing, you can look through some of our pallet ReadMes, such as [the one for our Payment Pallet](https://github.com/Popular-Coding/ventur/blob/wiki-dev-branch/pallets/payments/README.md), for a step-by-step walkthrough and examples for what we expect. 
+
+### GitHub Actions
+
+When you commit your changes to our repo, we will automatically run a series of actions to verify that merging your changes is safe. Here are the actions we run: 
+
+* Run unit tests with `cargo test`
+* Run test coverage check with `cargo tarpaulin -v`
+* Verify code builds with `cargo check --release`. Verification occurs for Ubuntu and MacOS
+* Verify docker builds with `docker-compose` and `docker build`
+* Look for lint errors with `cargo clippy`
+* Creates and pushes the image to Docker Hub
+
+## Larger Changes
+
+If you've any ideas for larger projects, or would like to take on a larger chunk of work, don't hesitate to reach out. You can any of the Popular Coding team:
+
+* [Gryczka](https://github.com/Gryczka)
+* [GinSiuCheng](https://github.com/GinSiuCheng)
+* [d-z-o](https://github.com/d-z-o)
+* [maciekzielonka](https://github.com/maciekzielonka)
+
+or email Patrick at patrick@popularcoding.com to help coordinate how we can fit in your ideas into our roadmap. 
