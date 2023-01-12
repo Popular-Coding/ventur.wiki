@@ -47,7 +47,7 @@ The Payments Pallet draws funds from an individual or an escrow account, and exe
 
 Take a look at our [source code](https://github.com/Popular-Coding/ventur/tree/wiki-dev-branch/pallets/payments) to see our implementation, and test it out yourself following the guide in our [ReadMe](https://github.com/Popular-Coding/ventur/blob/wiki-dev-branch/pallets/payments/README.md). 
 
-### [RFP] (https://docs.ventur.network/pallet_rfp/index.html)
+### [RFP](https://docs.ventur.network/pallet_rfp/index.html)
 
 With our RFP Pallet, businesses can publish Requests For Proposal and manage bids for work coming in from interested parties. RFP owners will be able to survey bids, negotiate proposals, and eventually accept a bid, kicking off the payment process. 
 
