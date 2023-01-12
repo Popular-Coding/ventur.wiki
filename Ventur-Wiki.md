@@ -27,6 +27,6 @@ Polkadot is also an open source ecosystem [seeing rapid growth in development ac
 ## Pallets
 ## dApps
 
-# Our Roadmap
+# The Ventur Roadmap
 ## The Roadmap
 ![Roadmap](https://github.com/Popular-Coding/ventur/blob/wiki-dev-branch/media/ventur_roadmap.png)
