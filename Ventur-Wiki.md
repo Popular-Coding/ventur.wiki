@@ -1,9 +1,9 @@
 Welcome to our Ventur Wiki, the one-stop-shop for all things you need to know when it comes to development at Ventur. Here you'll find:
 
-* Our roadmap
-* Style guides
-* Contributor guides 
-* Ventur GitHub commit strategies
+* [A description of Ventur](https://github.com/Popular-Coding/ventur/wiki/Ventur-Wiki#ventur)
+* [The Ventur Components](https://github.com/Popular-Coding/ventur/wiki/Ventur-Wiki#the-components-of-ventur)
+* [Our roadmap](https://github.com/Popular-Coding/ventur/wiki/Ventur-Wiki#the-ventur-roadmap)
+* [Contributor guides](https://github.com/Popular-Coding/ventur/wiki/Ventur-Wiki#contributing-to-ventur)
 
 # [Ventur](https://ventur.network/)
 
@@ -74,13 +74,15 @@ Here's our [source code](https://github.com/Popular-Coding/ventur/tree/wiki-dev-
 
 We welcome all contributions to Ventur, but to keep our development consistent and efficient, we request that if you choose to help us, you follow these guidelines: 
 
-## GitHub Flow
+## Ventur GitHub Flow
+
+At Ventur, we intend to follow the [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow)
 
 ### Branching Strategy
 
 Our production code all lives on the `main` branch in our [GitHub Repository](https://github.com/Popular-Coding/ventur/tree/main). To commit your changes to our `main` branch, please develop on your own, separate branch. You can do this by calling: 
 
-`git checkout -b <your-branch-name>`
+`git checkout -b <issue-name>-dev-branch`
 
 Once you're ready, push your commit to GitHub, and submit a pull request to merge your branch into the `main` branch. Code review is required to merge code, so request the Popular Coding team members
 
@@ -97,7 +99,7 @@ Please follow [these style guidelines](https://www.conventionalcommits.org/en/v1
 
 ### Test Coverage
 
-At Ventur, we know that a world that abandons testing abandons all hope for success and order, and instead plunges into a deep chasm of despair. That's why we strive for robust testing, which means manual end-to-end tests and extensive unit tests. For all of our pallets, we look to maintain a threshold of 75% test coverage. Luckily, the `cargo tarpaulin` command will compile your code, run your unit tests, and tell you what amount of test coverage you've achieved. We have `cargo tarpaulin` running in our GitHub pipeline, but you're welcome to also run `cargo tarpaulin` locally on your command line. If your code lowers our test coverage, or if you cannot reasonably achieve at least 75% test coverage, please include explanations for why in your pull request. 
+At Ventur, we know that a world that abandons testing abandons all hope for success and order, and instead plunges into a deep chasm of despair. That's why we strive for robust testing, which means manual end-to-end tests and extensive unit tests. For all of our pallets, we look to maintain a threshold of **75% test coverage**. Luckily, the `cargo tarpaulin` command will compile your code, run your unit tests, and tell you what amount of test coverage you've achieved. We have `cargo tarpaulin` running in our GitHub pipeline, but you're welcome to also run `cargo tarpaulin` locally on your command line. If your code lowers our test coverage, or if you cannot reasonably achieve at least 75% test coverage, please include explanations for why in your pull request. 
 
 For manual e2e testing, you can look through some of our pallet ReadMes, such as [the one for our Payment Pallet](https://github.com/Popular-Coding/ventur/blob/wiki-dev-branch/pallets/payments/README.md), for a step-by-step walkthrough and examples for what we expect. 
 
@@ -116,7 +118,7 @@ If any of the above steps fail, we will not be able to merge your changes into o
 
 ## Larger Changes
 
-If you've any ideas for larger projects, or would like to take on a larger chunk of work, don't hesitate to reach out. You can any of the Popular Coding team:
+If you've any ideas for larger projects, or would like to take on a larger chunk of work, don't hesitate to reach out. You can reach out to any of the Popular Coding team:
 
 * [Gryczka](https://github.com/Gryczka)
 * [GinSiuCheng](https://github.com/GinSiuCheng)
