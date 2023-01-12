@@ -112,6 +112,8 @@ When you commit your changes to our repo, we will automatically run a series of 
 * Look for lint errors with `cargo clippy`
 * Creates and pushes the image to Docker Hub
 
+If any of the above steps fail, we will not be able to merge your changes into our `main` branch.
+
 ## Larger Changes
 
 If you've any ideas for larger projects, or would like to take on a larger chunk of work, don't hesitate to reach out. You can any of the Popular Coding team:
