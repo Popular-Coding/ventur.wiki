@@ -25,6 +25,15 @@ Polkadot is also an open source ecosystem [seeing rapid growth in development ac
 
 # The Components Of Ventur
 ## Pallets
+### [NT-NFT](https://docs.ventur.network/pallet_ntnft/index.html)
+
+The NT-NFT is the centerpiece of our network. Based on the [Uniques Pallet](https://crates.parity.io/pallet_uniques/index.html), it functions just as any other NFT might, except it is non-transferrable. Once an NFT is assigned to an account, it is theirs to keep until it is discarded. 
+
+The primary use case for the NT-NFT is credentialing. As a business, you may restrict your Requests For Proposals to bidders only to bidders who have been certified with a certain DAO, or other organization. You can check for the presence of this NT-NFT, and know with certainty that they have earned the certification; it was not purchased or granted by anyone other than the certifying organization. This can give you peace of mind that your bidders are qualified. 
+
+For details on implementation, functionality, and testing, check out the [source code](https://github.com/Popular-Coding/ventur/tree/wiki-dev-branch/pallets/nt-nft) and the [ReadMe](https://github.com/Popular-Coding/ventur/blob/wiki-dev-branch/pallets/nt-nft/README.md)
+
+
 ## dApps
 
 # The Ventur Roadmap
