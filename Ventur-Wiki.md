@@ -76,26 +76,28 @@ We welcome all contributions to Ventur, but to keep our development consistent a
 
 ## Ventur GitHub Flow
 
-At Ventur, we intend to follow the [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow)
+At Ventur, we follow the [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow) workflow.
 
-### Branching Strategy
+### Branch Naming Conventions
 
-Our production code all lives on the `main` branch in our [GitHub Repository](https://github.com/Popular-Coding/ventur/tree/main). To commit your changes to our `main` branch, please develop on your own, separate branch. You can do this by calling: 
+To contribute pr's please follow the a `<username>/<issue#>` naming convention for your branches.
 
-`git checkout -b <issue-name>-dev-branch`
+### Pull Requests and Reviews
 
-Once you're ready, push your commit to GitHub, and submit a pull request to merge your branch into the `main` branch. Code review is required to merge code, so request the Popular Coding team members
+Once you're ready, push your commit to GitHub, and submit a pull request. 
+
+Code review is required to merge code, so request the Popular Coding team members
 
 * [Gryczka](https://github.com/Gryczka)
 * [GinSiuCheng](https://github.com/GinSiuCheng)
 * [d-z-o](https://github.com/d-z-o)
 * [maciekzielonka](https://github.com/maciekzielonka)
 
-as reviewers for the pull requests. Please describe the changes as well as your test plan when submitting your pull request. We will review the differential, and try to get back with comments within 24 hours. 
+as reviewers for the pull requests. Please describe the changes as well as your test plan when submitting your pull request. 
 
 ### Semantic Commits
 
-Please follow [these style guidelines](https://www.conventionalcommits.org/en/v1.0.0/) when committing your code.
+Please follow [these naming conventions](https://www.conventionalcommits.org/en/v1.0.0/) when committing your code.
 
 ### Test Coverage
 
@@ -118,11 +120,5 @@ If any of the above steps fail, we will not be able to merge your changes into o
 
 ## Larger Changes
 
-If you've any ideas for larger projects, or would like to take on a larger chunk of work, don't hesitate to reach out. You can reach out to any of the Popular Coding team:
-
-* [Gryczka](https://github.com/Gryczka)
-* [GinSiuCheng](https://github.com/GinSiuCheng)
-* [d-z-o](https://github.com/d-z-o)
-* [maciekzielonka](https://github.com/maciekzielonka)
-
-or email Patrick at patrick@popularcoding.com to help coordinate how we can fit in your ideas into our roadmap. 
+If you have any ideas for larger projects, or would like to take on a larger chunk of work, don't hesitate to reach out.
+Email us at contact@popularcoding.com to help coordinate how we can fit in your ideas into our roadmap. 
