@@ -53,20 +53,6 @@ With our RFP Pallet, businesses can publish Requests For Proposal and manage bid
 
 Here's our [source code](https://github.com/Popular-Coding/ventur/tree/wiki-dev-branch/pallets/rfp) and our [ReadMe](https://github.com/Popular-Coding/ventur/blob/wiki-dev-branch/pallets/rfp/README.md) for more information. 
 
-## dApps
-
-### Ventur Verified
-
-### Subscription dApp
-
-### RFP dApp
-
-### Payroll dApp
-
-### Hiring Portal
-
-### Professional Networking dApp
-
 # The Ventur Roadmap
 ### [Check out our Roadmap on GitHub](https://github.com/orgs/Popular-Coding/projects/6)
 
